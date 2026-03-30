@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez Tasty Food vos besoins de nourritures. Formulaire de contact et coordonnées.">
+    <title>Contact | Tasty Food</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icone">T</span>
+                <span class="logo-texte">Tasty <span>Food</span></span>
+            </a>
+            
+            <nav class="nav">
+                <a href="index.html" class="nav-lien">Accueil</a>
+                <a href="a-propos.html" class="nav-lien">À propos</a>
+                <a href="services.html" class="nav-lien">Services</a>
+                <a href="contact.html" class="nav-lien actif">Contact</a>
+            </nav>
+            
+            <button class="nav-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Section principale -->
+    <section class="page-section">
+        <div class="container">
+            <div class="page-header">
+                <span class="page-surtitre">Parlons-en</span>
+                <h1 class="page-titre">Contactez-nous</h1>
+                <p class="page-description">
+                    Une graduation ? Une reception ? N'hésitez pas à nous écrire. 
+                    Nous vous répondrons dans les plus brefs délais.
+                </p>
+            </div>
+            
+            <div class="contact-grille">
+                <!-- Informations de contact -->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-item-icone">📍</div>
+                        <div class="contact-item-texte">
+                            <h4>Adresse</h4>
+                            <p>Route nationale #2<br>port au princes</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icone">📧</div>
+                        <div class="contact-item-texte">
+                            <h4>Email</h4>
+                            <p>contact@TastyFood.fr</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icone">📞</div>
+                        <div class="contact-item-texte">
+                            <h4>Téléphone</h4>
+                            <p>509 44122118</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icone">🕐</div>
+                        <div class="contact-item-texte">
+                            <h4>Horaires</h4>
+                            <p>Lun - Ven : 9h - 18h<br>Sam : 10h - 16h</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Formulaire -->
+                <form class="formulaire">
+                    <div class="form-groupe">
+                        <label for="nom" class="form-label">Nom complet</label>
+                        <input 
+                            type="text" 
+                            id="nom" 
+                            name="nom" 
+                            class="form-input" 
+                            placeholder="Votre nom"
+                            required
+                        >
+                    </div>
+                    
+                    <div class="form-groupe">
+                        <label for="email" class="form-label">Email</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            class="form-input" 
+                            placeholder="votre@email.fr"
+                            required
+                        >
+                    </div>
+                    
+                    <div class="form-groupe">
+                        <label for="sujet" class="form-label">Sujet</label>
+                        <input 
+                            type="text" 
+                            id="sujet" 
+                            name="sujet" 
+                            class="form-input" 
+                            placeholder="Objet de votre message"
+                        >
+                    </div>
+                    
+                    <div class="form-groupe">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            class="form-textarea" 
+                            placeholder="Décrivez votre demande..."
+                            required
+                        ></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-principal">
+                        Envoyer le message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grille">
+                <div class="footer-marque">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icone">T</span>
+                        <span class="logo-texte">Tasty <span>Food</span></span>
+                    </a>
+                    <p>
+                        Votre partenaire en matiere de cuisine de confiance. 
+                        Solutions innovantes et service personnalisé.
+                    </p>
+                    <div class="footer-reseaux">
+                        <a href="#" class="reseau-lien" aria-label="Facebook">f</a>
+                        <a href="#" class="reseau-lien" aria-label="Twitter">t</a>
+                        <a href="#" class="reseau-lien" aria-label="Instagram">i</a>
+                        <a href="#" class="reseau-lien" aria-label="LinkedIn">in</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-titre">Navigation</h4>
+                    <ul class="footer-liens">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="a-propos.html">À propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-titre">Services</h4>
+                    <ul class="footer-liens">
+                        <li><a href="services.html">commande a domicile</a></li>
+                        <li><a href="services.html">graduation</a></li>
+                        <li><a href="services.html">reception</a></li>
+                        <li><a href="services.html">activites speciales</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-titre">Contact</h4>
+                    <ul class="footer-liens">
+                        <li>Route nationale #2</li>
+                        <li>port au prince</li>
+                        <li>contact@TastyFood.fr</li>
+                        <li>509 44122118</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tasty Food . Tous droits réservés.</p>
+                <p>Conçu avec passion</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
